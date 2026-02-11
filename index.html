@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Story ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #ffdde1, #fccb90);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    color: rgb(198, 40, 40);
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Background hearts */
+.bg-hearts::before,
+.bg-hearts::after {
+    content: "❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200%;
+    font-size: 32px;
+    opacity: 0.05;
+    animation: floatBackground 60s linear infinite;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.bg-hearts::after {
+    top: 60%;
+    animation-duration: 80s;
+}
+
+@keyframes floatBackground {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+section {
+    min-height: 100vh;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+    margin-bottom: 20px;
+}
+
+.memory {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 60px 0;
+    opacity: 0;
+    transition: all 0.9s ease;
+}
+
+.memory.left {
+    transform: translateX(-80px);
+}
+
+.memory.right {
+    transform: translateX(80px);
+}
+
+.memory.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.memory img {
+    width: 90%;
+    max-width: 320px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    transition: transform 0.4s ease;
+}
+
+.memory img:hover {
+    transform: scale(1.03);
+}
+
+.memory p {
+    max-width: 90%;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Buttons container */
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Yes button pulse */
+@keyframes pulse {
+    0% { box-shadow: 0 0 10px rgba(255, 77, 109, 0.6); }
+    50% { box-shadow: 0 0 25px rgba(255, 77, 109, 1); }
+    100% { box-shadow: 0 0 10px rgba(255, 77, 109, 0.6); }
+}
+
+#yesBtn {
+    background-color: #ff4d6d;
+    color: white;
+    animation: pulse 2s infinite;
+}
+
+#noBtn {
+    background-color: white;
+    color: #ff4d6d;
+}
+
+.hidden {
+    display: none;
+}
+
+#finalMessage {
+    margin-top: 30px;
+    font-size: 1.3rem;
+    animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: floatUp 4s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+/* Extra mobile tuning */
+@media (max-width: 480px) {
+    section {
+        padding: 50px 15px;
+    }
+
+    .memory {
+        margin: 40px 0;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-hearts"></div>
+
+<section>
+    <h1>From The Day We Met...</h1>
+</section>
+
+<section>
+
+    <div class="memory left">
+        <img src="IMage 3.jpeg">
+        <p>I had no idea we would be anywhere near where we are now.</p>
+    </div>
+
+    <div class="memory right">
+        <img src="image 2.jpeg">
+        <p>I wasn't getting anything even when you were dropping obvious hints (APPARENTLY) left and right. Until you asked me "Do you think I'm giving you hints?".</p>
+    </div>
+
+    <div class="memory left">
+        <img src="IMage 1.jpeg">
+        <p>That night of thruth or dare and soju. Definitely my favorite core memory, that changed how I see you.</p>
+    </div>
+
+    <div class="memory right">
+        <img src="image 4.jpeg">
+        <p>I was slowly falling for you. Poeple around me were telling me before I even realized though I was denying it. ( 100% black magic ) </p>
+    </div>
+
+    <div class="memory left">
+        <img src="IMage 5.jpeg">
+        <p>Every little moment with you just feels right. That’s why on November 13th, I asked you the question that made us… us.</p>
+    </div>
+
+    <div class="memory right">
+        <img src="IMage 6.jpeg">
+        <p>And now… here we are. You’re my favorite person and I’m so glad I get to call you mine.</p>
+    </div>
+
+</section>
+
+<section>
+    <h1>So there's only one question left...</h1>
+    <h1>Will you be my Valentine?</h1>
+
+    <div class="button-container">
+        <button id="yesBtn">Yes ❤️</button>
+        <button id="noBtn">No 😏 (Try me) </button>
+    </div>
+
+    <div id="finalMessage" class="hidden">
+        Best decision ever.
+    </div>
+</section>
+
+<script>
+// Scroll reveal
+const memories = document.querySelectorAll('.memory');
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+        }
+    });
+}, { threshold: 0.3 });
+
+memories.forEach(memory => observer.observe(memory));
+
+// Button growth logic (mobile safe)
+const yesBtn = document.getElementById("yesBtn");
+const noBtn = document.getElementById("noBtn");
+const finalMessage = document.getElementById("finalMessage");
+
+let yesSize = 1;
+let noSize = 1;
+
+noBtn.addEventListener("click", () => {
+    yesSize += 0.15;
+    noSize -= 0.08;
+
+    yesBtn.style.transform = `scale(${yesSize})`;
+    noBtn.style.transform = `scale(${noSize})`;
+
+    if (noSize <= 0.4) {
+        noBtn.style.display = "none";
+    }
+});
+
+yesBtn.addEventListener("click", () => {
+    finalMessage.classList.remove("hidden");
+    createHearts();
+});
+
+function createHearts() {
+    setInterval(() => {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 4000);
+    }, 300);
+}
+</script>
+
+</body>
+</html>
